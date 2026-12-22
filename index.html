@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Personal Portfolio &mdash; B.Tech CSE (AI &amp; ML) | RISU</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Animated Background Glows -->
+  <div class="ambient ambient-1" aria-hidden="true"></div>
+  <div class="ambient ambient-2" aria-hidden="true"></div>
+
+  <!-- Sticky Navigation Bar -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="logo">AIML<span>.dev</span></a>
+
+      <nav aria-label="Portfolio sections">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home" class="active">Home</a></li>
+          <li><a href="#about">About Me</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="Toggle light or dark theme" title="Toggle theme">
+          &#9790;
+        </button>
+        <button id="menuToggle" class="icon-btn mobile-only" type="button" aria-label="Toggle menu" aria-expanded="false">
+          &#9776;
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. HOME SECTION -->
+    <section id="home" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-text reveal">
+          <span class="status-badge">
+            <span class="dot"></span> B.Tech CSE (AI &amp; ML) &bull; 1st Semester &bull; RISU
+          </span>
+          <h1>Hi, I'm <span class="gradient-text">Your Name</span></h1>
+          <p class="typing-line">
+            <span id="typingText"></span><span class="cursor">|</span>
+          </p>
+          <p class="hero-desc">
+            A first-semester B.Tech CSE (AI &amp; ML) student at
+            <strong>Rungta International Skills University</strong>, passionate about
+            building attractive, animated web experiences and exploring Artificial Intelligence.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">View My Projects</a>
+            <button type="button" id="helloBtn" class="btn btn-outline">
+              Say Hello &#128075;
+            </button>
+          </div>
+
+          <!-- Interactive JS Message Display -->
+          <div id="greetingBanner" class="greeting-banner" role="status" aria-live="polite" hidden></div>
+        </div>
+
+        <!-- Profile Photo Frame -->
+        <div class="hero-photo reveal">
+          <div class="photo-ring">
+            <div class="photo-inner">
+              <!--
+                To use your own photo:
+                1. Save your photo as "profile.jpg" inside the portfolio folder.
+                2. Uncomment the <img> line below and remove the <svg> block.
+              -->
+              <!-- <img src="profile.jpg" alt="Your portrait photo" /> -->
+              <svg viewBox="0 0 240 240" class="avatar-svg" role="img" aria-label="Illustration portrait placeholder">
+                <defs>
+                  <linearGradient id="avatarBg" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#1e293b" />
+                    <stop offset="100%" stop-color="#312e81" />
+                  </linearGradient>
+                  <linearGradient id="shirtGrad" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#06b6d4" />
+                    <stop offset="100%" stop-color="#6366f1" />
+                  </linearGradient>
+                </defs>
+                <rect width="240" height="240" fill="url(#avatarBg)" />
+                <circle cx="120" cy="96" r="42" fill="#f1c27d" />
+                <path d="M78 88c0-28 20-48 44-48 25 0 42 18 42 46-11-12-26-16-44-16s-32 6-42 18z" fill="#1e1b4b" />
+                <circle cx="105" cy="97" r="4" fill="#1e293b" />
+                <circle cx="135" cy="97" r="4" fill="#1e293b" />
+                <path d="M106 113c6 7 22 7 28 0" stroke="#7c2d12" stroke-width="3.5" fill="none" stroke-linecap="round" />
+                <path d="M46 240c8-56 38-84 74-84s66 28 74 84z" fill="url(#shirtGrad)" />
+              </svg>
+            </div>
+          </div>
+          <p class="photo-caption">Replace with your own <code>profile.jpg</code></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT ME SECTION -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title reveal">About Me</h2>
+        <div class="card about-card reveal">
+          <p>
+            I am a first-semester <strong>B.Tech CSE (AI &amp; ML)</strong> student at
+            <strong>Rungta International Skills University</strong>. I am passionate about
+            frontend web development, smooth UI animations, and building smart solutions
+            powered by Artificial Intelligence and Machine Learning.
+          </p>
+          <p>
+            I love turning ideas into clean, responsive websites while strengthening my
+            fundamentals in HTML, CSS, JavaScript, and problem solving.
+          </p>
+
+          <div class="about-facts">
+            <div class="fact">
+              <strong>University</strong>
+              <span>Rungta International Skills University</span>
+            </div>
+            <div class="fact">
+              <strong>Course &amp; Term</strong>
+              <span>B.Tech CSE (AI &amp; ML) &bull; Sem 1</span>
+            </div>
+            <div class="fact">
+              <strong>Focus</strong>
+              <span>Web Dev, AI &amp; ML</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. EDUCATION SECTION -->
+    <section id="education" class="section">
+      <div class="container">
+        <h2 class="section-title reveal">Education</h2>
+        <div class="timeline">
+          <article class="timeline-item card reveal">
+            <span class="year-badge">2026 &ndash; 2030 (1st Semester)</span>
+            <h3>B.Tech in Computer Science &amp; Engineering (AI &amp; ML)</h3>
+            <p class="institution">Rungta International Skills University</p>
+            <p>
+              Currently pursuing my First Semester with a focus on HTML, CSS,
+              JavaScript, Programming Fundamentals, Engineering Mathematics, and
+              foundations of Artificial Intelligence &amp; Machine Learning.
+            </p>
+          </article>
+
+          <article class="timeline-item card reveal">
+            <span class="year-badge">Completed</span>
+            <h3>Higher Secondary (Class XII &ndash; Science)</h3>
+            <p class="institution">Your School Name</p>
+            <p>
+              Replace this with your school name, board, passing year, and percentage.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. SKILLS SECTION -->
+    <section id="skills" class="section">
+      <div class="container">
+        <h2 class="section-title reveal">Skills</h2>
+        <div class="skills-grid">
+          <div class="skill-card card reveal">
+            <div class="skill-top">
+              <span>HTML5 &amp; Semantic Markup</span>
+              <span>92%</span>
+            </div>
+            <div class="bar-track">
+              <div class="bar-fill" style="--level: 92%"></div>
+            </div>
+          </div>
+
+          <div class="skill-card card reveal">
+            <div class="skill-top">
+              <span>CSS3, Flexbox &amp; Animations</span>
+              <span>88%</span>
+            </div>
+            <div class="bar-track">
+              <div class="bar-fill" style="--level: 88%"></div>
+            </div>
+          </div>
+
+          <div class="skill-card card reveal">
+            <div class="skill-top">
+              <span>JavaScript (ES6 &amp; DOM)</span>
+              <span>78%</span>
+            </div>
+            <div class="bar-track">
+              <div class="bar-fill" style="--level: 78%"></div>
+            </div>
+          </div>
+
+          <div class="skill-card card reveal">
+            <div class="skill-top">
+              <span>Git &amp; GitHub</span>
+              <span>80%</span>
+            </div>
+            <div class="bar-track">
+              <div class="bar-fill" style="--level: 80%"></div>
+            </div>
+          </div>
+
+          <div class="skill-card card reveal">
+            <div class="skill-top">
+              <span>Responsive Web Design</span>
+              <span>85%</span>
+            </div>
+            <div class="bar-track">
+              <div class="bar-fill" style="--level: 85%"></div>
+            </div>
+          </div>
+
+          <div class="skill-card card reveal">
+            <div class="skill-top">
+              <span>AI &amp; ML Fundamentals</span>
+              <span>70%</span>
+            </div>
+            <div class="bar-track">
+              <div class="bar-fill" style="--level: 70%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. PROJECTS SECTION -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title reveal">Projects</h2>
+        <div class="projects-grid">
+          <article class="project-card card reveal">
+            <span class="project-tag">HTML &bull; CSS</span>
+            <h3>RISU College Webpage</h3>
+            <p>
+              An animated college webpage for Rungta International Skills University
+              with navigation hover effects, font pairing, and 3 B.Tech course boxes.
+            </p>
+            <a href="../college-webpage/index.html" class="project-link">Open Project &rarr;</a>
+          </article>
+
+          <article class="project-card card reveal">
+            <span class="project-tag">HTML &bull; CSS &bull; JS</span>
+            <h3>Simple Calculator</h3>
+            <p>
+              A sleek glassmorphic calculator supporting addition, subtraction,
+              multiplication, division, input validation, and recent history.
+            </p>
+            <a href="../calculator/index.html" class="project-link">Open Project &rarr;</a>
+          </article>
+
+          <article class="project-card card reveal">
+            <span class="project-tag">Portfolio</span>
+            <h3>Personal Portfolio Site</h3>
+            <p>
+              This animated B.Tech CSE (AI &amp; ML) portfolio with scroll reveals,
+              typing effects, interactive greetings, and a light/dark theme toggle.
+            </p>
+            <a href="#home" class="project-link">Back to Top &uarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. CONTACT SECTION -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section-title reveal">Contact</h2>
+        <div class="contact-grid">
+          <div class="card contact-info reveal">
+            <h3>Let's Connect</h3>
+            <p>
+              Have a project idea, question, or just want to say hello? Send me a
+              message using the form or reach out directly.
+            </p>
+            <ul>
+              <li><strong>Email:</strong> your.name@example.com</li>
+              <li><strong>University:</strong> Rungta International Skills University</li>
+              <li><strong>GitHub:</strong> github.com/yourusername</li>
+            </ul>
+          </div>
+
+          <form id="contactForm" class="card contact-form reveal">
+            <label>
+              <span>Your Name</span>
+              <input type="text" id="senderName" placeholder="Enter your name" required />
+            </label>
+            <label>
+              <span>Your Email</span>
+              <input type="email" id="senderEmail" placeholder="you@example.com" required />
+            </label>
+            <label>
+              <span>Message</span>
+              <textarea id="senderMsg" rows="4" placeholder="Write a short message..." required></textarea>
+            </label>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+            <p id="formFeedback" class="form-feedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Your Name &bull; B.Tech CSE (AI &amp; ML), 1st Semester &bull; Rungta International Skills University</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
